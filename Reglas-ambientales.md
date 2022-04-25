@@ -13,9 +13,12 @@ Dentro de la directva se permite la concentración máxima del 0,1% en cuanto al
 La conformidad total con la RoHS exige no sólo la limitación del uso de las substancias prohibidas por la Directiva, sino también la adaptación de los materiales para el proceso de soldar sin plomo, o sea el endurecimiento del material mismo a una temperatura de soldar más alta. Desgraciadamente, las aleaciones para soldar sin plomo se funden en temperaturas más altas por unos 40°C que las aleaciones con plomo. Se alarga la duración de soldar, lo que influye negativamente sobre la calidad de la soldadura obtenida. Una alternativa eventual en este caso son los pegamentos electroconductivos pero hoy en día no se les usa generalmente.
 
 ### LAS MARCAS GREEN Y PB FREE
+<img src="https://user-images.githubusercontent.com/47614558/165192684-83a7da04-adcf-4a19-b7f3-f7d5c8fb3a0a.png" >
+
 Se suele encontrar también las marcas green y PB free, puestas por los productores. No son marcas conformes con la directiva RoHS. La primera significa solamente el uso limitado de substancias nocivas, sin adaptación al proceso de soldadura sin plomo (una temperatura de soldar más alta), la segunda en cambio, denota un producto sin plomo.
 
 ### Directiva de Residuos de Aparatos Eléctricos y Electrónicos (Waste Electrical and Electronic Equipment, WEEE)
+
 <img src="https://user-images.githubusercontent.com/47614558/165191808-9914b8b5-4c46-4840-814d-be739032c9f8.png" width="200" height="200">
 
 La WEEE es una directiva del Parlamento Europeo y del Consejo de la Unión Europea (2012/19/UE) sobre la restricción del uso de ciertas sustancias peligrosas en aparatos eléctricos y electrónicos. La intención de la directiva es reducir los residuos de aparatos eléctricos y electrónicos, aumentar la recuperación mediante el reciclaje y mejorar el proceso medioambiental de los fabricantes. La directiva se concentra específicamente en los aparatos dependientes de corrientes eléctricas o campos electromagnéticos para que funcionen debidamente y se diseñan para utilizar con una tensión nominal que no supere los 1000 voltios AC y 1500 voltios DC.
