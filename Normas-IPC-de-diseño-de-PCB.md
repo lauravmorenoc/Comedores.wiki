@@ -6,7 +6,7 @@ Funciones eléctricas a tener en consideración:
 
 Respecto a la última, es una buena práctica separar la tarjeta en áreas de alta, media y baja frecuencia, como se muestra en la siguiente imagen:
 
-![image](https://user-images.githubusercontent.com/42346349/165010593-6b71edb5-b15d-46cc-8ae8-05ce7c647e70.png)
+<img src="https://user-images.githubusercontent.com/42346349/165010593-6b71edb5-b15d-46cc-8ae8-05ce7c647e70.png" width="100">
 
 * Todos los caminos que llevan señales digitales o análogas deben estar separados entre ellos, incluyendo conductores y planos de tierra.
 
